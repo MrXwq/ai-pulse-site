@@ -19,7 +19,9 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: main
-      - name: Read public feeds
+      - name: Update PostgreSQL and export public news
+        env:
+          PULSE_DATABASE_URL: ${{ secrets.PULSE_DATABASE_URL }}
         run: node job/update.mjs
       - name: Retain new articles
         run: |
