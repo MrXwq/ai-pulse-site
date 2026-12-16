@@ -1,5 +1,31 @@
 [
   {
+    "co": "claude",
+    "id": "3cda2ec0fd020b1e",
+    "cat": 1,
+    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "date": "2026-12-16",
+    "tags": [],
+    "model": "Claude Fable 5.2",
+    "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+    "points": [],
+    "source": "Anthropic",
+    "summary": "Announcements"
+  },
+  {
+    "co": "google",
+    "id": "1d729e7a7bce0c11",
+    "cat": 3,
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "date": "2026-12-15",
+    "tags": [],
+    "model": "",
+    "title": "A more helpful creative agent in Google Flow",
+    "points": [],
+    "source": "Google AI",
+    "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace."
+  },
+  {
     "co": "google",
     "id": "2e3075266eef1991",
     "cat": 3,
@@ -24,6 +50,32 @@
     "points": [],
     "source": "Google AI",
     "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation."
+  },
+  {
+    "co": "openai",
+    "id": "48a78baafcf21826",
+    "cat": 3,
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "date": "2026-12-15",
+    "tags": [],
+    "model": "",
+    "title": "Dynamic Weird Machine Programming",
+    "points": [],
+    "source": "OpenAI",
+    "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+  },
+  {
+    "co": "openai",
+    "id": "69b0f9e3da4c2433",
+    "cat": 3,
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "date": "2026-12-15",
+    "tags": [],
+    "model": "",
+    "title": "The judgement bubble",
+    "points": [],
+    "source": "OpenAI",
+    "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
   },
   {
     "co": "google",
