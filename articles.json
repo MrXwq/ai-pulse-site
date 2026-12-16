@@ -1,530 +1,595 @@
 [
   {
-    "co": "claude",
-    "id": "3cda2ec0fd020b1e",
-    "cat": 1,
-    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "id": "1d320f90d0c19346",
+    "co": "openai",
     "date": "2026-12-16",
+    "cat": 3,
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "model": "",
+    "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+    "points": [],
     "tags": [],
-    "model": "Claude Fable 5.2",
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "source": "OpenAI"
+  },
+  {
+    "id": "3cda2ec0fd020b1e",
+    "co": "claude",
+    "date": "2026-12-16",
+    "cat": 1,
     "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+    "model": "Claude Fable 5.2",
+    "summary": "Announcements",
     "points": [],
-    "source": "Anthropic",
-    "summary": "Announcements"
+    "tags": [],
+    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "source": "Anthropic"
   },
   {
+    "id": "832e5970b2824a56",
+    "co": "claude",
+    "date": "2026-12-16",
+    "cat": 3,
+    "title": "Advancing the Model Hardware Standard with Arm",
+    "model": "",
+    "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+    "points": [],
+    "tags": [],
+    "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+    "source": "Anthropic"
+  },
+  {
+    "id": "a3fcfc9743cfba61",
     "co": "google",
+    "date": "2026-12-16",
+    "cat": 3,
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "model": "",
+    "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+    "points": [],
+    "tags": [],
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "source": "Google AI"
+  },
+  {
+    "id": "d63f5eab9b1a67ee",
+    "co": "openai",
+    "date": "2026-12-16",
+    "cat": 3,
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "model": "",
+    "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+    "points": [],
+    "tags": [],
+    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "source": "OpenAI"
+  },
+  {
+    "id": "e7a5d57fc1b1d18a",
+    "co": "google",
+    "date": "2026-12-16",
+    "cat": 3,
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "model": "",
+    "summary": "Google DeepMind 发布了新动态，点击查看官方原文。",
+    "points": [],
+    "tags": [],
+    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "source": "Google DeepMind"
+  },
+  {
     "id": "1d729e7a7bce0c11",
-    "cat": 3,
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "co": "google",
     "date": "2026-12-15",
-    "tags": [],
-    "model": "",
+    "cat": 3,
     "title": "A more helpful creative agent in Google Flow",
+    "model": "",
+    "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
     "points": [],
-    "source": "Google AI",
-    "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace."
+    "tags": [],
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "source": "Google AI"
   },
   {
-    "co": "google",
     "id": "2e3075266eef1991",
-    "cat": 3,
-    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "co": "google",
     "date": "2026-12-15",
-    "tags": [],
-    "model": "",
+    "cat": 3,
     "title": "Lyria 4: Evolving music generation into co-production",
+    "model": "",
+    "summary": "Google DeepMind 发布了新动态，点击查看官方原文。",
     "points": [],
-    "source": "Google DeepMind",
-    "summary": "Google DeepMind 发布了新动态，点击查看官方原文。"
+    "tags": [],
+    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "source": "Google DeepMind"
   },
   {
-    "co": "google",
     "id": "44097898649688bd",
+    "co": "google",
+    "date": "2026-12-15",
     "cat": 2,
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "model": "",
+    "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+    "points": [],
+    "tags": [],
     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-    "date": "2026-12-15",
-    "tags": [],
-    "model": "",
-    "title": "How Gemini 4 is helping scientists accelerate their research",
-    "points": [],
-    "source": "Google AI",
-    "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation."
+    "source": "Google AI"
   },
   {
-    "co": "openai",
     "id": "48a78baafcf21826",
-    "cat": 3,
-    "url": "https://openai.com/index/dynamic-weird-machine-programming",
-    "date": "2026-12-15",
-    "tags": [],
-    "model": "",
-    "title": "Dynamic Weird Machine Programming",
-    "points": [],
-    "source": "OpenAI",
-    "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
-  },
-  {
     "co": "openai",
+    "date": "2026-12-15",
+    "cat": 3,
+    "title": "Dynamic Weird Machine Programming",
+    "model": "",
+    "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+    "points": [],
+    "tags": [],
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "source": "OpenAI"
+  },
+  {
     "id": "69b0f9e3da4c2433",
-    "cat": 3,
-    "url": "https://openai.com/index/the-judgement-bubble",
+    "co": "openai",
     "date": "2026-12-15",
-    "tags": [],
-    "model": "",
+    "cat": 3,
     "title": "The judgement bubble",
+    "model": "",
+    "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
     "points": [],
-    "source": "OpenAI",
-    "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
+    "tags": [],
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "source": "OpenAI"
   },
   {
-    "co": "google",
     "id": "f55628ee0b6bc4c2",
-    "cat": 2,
-    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "co": "google",
     "date": "2026-12-15",
-    "tags": [],
-    "model": "",
+    "cat": 2,
     "title": "How Gemini 4 is helping scientists accelerate their research",
+    "model": "",
+    "summary": "Google DeepMind 发布了新动态，点击查看官方原文。",
     "points": [],
-    "source": "Google DeepMind",
-    "summary": "Google DeepMind 发布了新动态，点击查看官方原文。"
+    "tags": [],
+    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "source": "Google DeepMind"
   },
   {
-    "co": "google",
     "id": "google1",
-    "cat": 3,
-    "tip": "做 AI 产品时，可以多测一类输入：用户只用一句口语描述问题，没有写清背景和期望格式。",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+    "co": "google",
     "date": "2026-12-15",
-    "hero": "",
-    "tags": [],
-    "model": "",
+    "cat": 3,
     "title": "Google 分析 6,000 万次 AI 对话，九成与工作无关",
+    "summary": "学习外语、修理物品、安排家务，日常生活才是多数人使用 AI 的场景。",
     "points": [
       "Google 的 ATLAS 报告分析了 151 个国家的去标识化交互数据。",
       "写作、数据分析和项目规划是常见的工作用途。样本中约九成对话围绕日常生活展开。"
     ],
-    "summary": "学习外语、修理物品、安排家务，日常生活才是多数人使用 AI 的场景。"
+    "tip": "做 AI 产品时，可以多测一类输入：用户只用一句口语描述问题，没有写清背景和期望格式。",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+    "model": "",
+    "tags": [],
+    "hero": ""
   },
   {
-    "co": "openai",
     "id": "openai0",
-    "cat": 3,
-    "tip": "拿一个小组件试试并行分工：一个任务补测试，另一个检查无障碍问题，最后自己审查差异。",
-    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "co": "openai",
     "date": "2026-12-15",
-    "hero": "",
-    "tags": [],
-    "model": "",
+    "cat": 3,
     "title": "OpenAI 发布企业 AI 使用报告，头部企业优势扩大",
+    "summary": "典型企业的 AI 用量一年翻了一倍多，但头部企业和它们的用量差距扩大到了 8.1 倍。",
     "points": [
       "OpenAI 将使用量排名前 10% 的公司与中位数附近的公司进行对比。两者差距从 5 月的 4.9 倍扩大到 11 月的 8.1 倍。",
       "报告举例，Asana 的工程师同时调度多个 Codex 智能体替换旧测试系统。这是单个团队的案例，用量也不能直接等同于生产力。"
     ],
-    "summary": "典型企业的 AI 用量一年翻了一倍多，但头部企业和它们的用量差距扩大到了 8.1 倍。"
+    "tip": "拿一个小组件试试并行分工：一个任务补测试，另一个检查无障碍问题，最后自己审查差异。",
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "model": "",
+    "tags": [],
+    "hero": ""
   },
   {
-    "co": "deepseek",
     "id": "ds1214",
-    "cat": 1,
-    "tip": "在测试环境给它一个结账页，让它逐步检查表单校验、弹窗和错误提示，停在提交订单之前。",
-    "url": "https://api-docs.deepseek.com/zh-cn/news/news261214/",
+    "co": "deepseek",
     "date": "2026-12-14",
-    "hero": "DeepSeek V4.1 Flash 迎来升级",
-    "tags": [
-      "智能体",
-      "编程",
-      "电脑操作"
-    ],
-    "model": "DeepSeek V4.1 Flash",
+    "cat": 1,
     "title": "DeepSeek V4.1 Flash 更新，强化电脑操作与长任务执行",
+    "summary": "新版通过并行调用工具缩短等待时间，还能在授权后操作电脑，连续完成更复杂的编程和网页任务。",
     "points": [
       "相比 1017 版，1214 版在相近输出长度下并行处理更多工具调用，缩短了编程和长任务的总耗时。",
       "新版加强了读屏和多步操作。在适配的智能体框架中，模型能根据页面反馈继续执行任务。",
       "从少量提示和素材搭建完整项目的能力也有提升。网页、App 和 API 已切换，调用名 deepseek-flash 和价格不变。"
     ],
-    "summary": "新版通过并行调用工具缩短等待时间，还能在授权后操作电脑，连续完成更复杂的编程和网页任务。"
+    "tip": "在测试环境给它一个结账页，让它逐步检查表单校验、弹窗和错误提示，停在提交订单之前。",
+    "url": "https://api-docs.deepseek.com/zh-cn/news/news261214/",
+    "model": "DeepSeek V4.1 Flash",
+    "tags": [
+      "智能体",
+      "编程",
+      "电脑操作"
+    ],
+    "hero": "DeepSeek V4.1 Flash 迎来升级"
   },
   {
-    "co": "openai",
     "id": "openai2",
-    "cat": 2,
-    "tip": "试着让它在本地页面按步骤复现一个交互问题，观察哪一步偏离预期，及时纠正。",
-    "url": "https://openai.com/index/meet-skydive",
+    "co": "openai",
     "date": "2026-12-14",
-    "hero": "",
-    "tags": [],
-    "model": "",
+    "cat": 2,
     "title": "OpenAI 推出 Skydive，用语音指挥 ChatGPT 操作 Mac",
+    "summary": "你可以边看它操作应用，边用语音或文字纠正下一步。",
     "points": [
       "Skydive 集成在 macOS 版 ChatGPT 桌面应用中，可识别屏幕内容、点击、输入和切换应用。",
       "按照 OpenAI 自测，速度超过原有电脑操作能力的 10 倍。实际速度取决于任务和应用。"
     ],
-    "summary": "你可以边看它操作应用，边用语音或文字纠正下一步。"
+    "tip": "试着让它在本地页面按步骤复现一个交互问题，观察哪一步偏离预期，及时纠正。",
+    "url": "https://openai.com/index/meet-skydive",
+    "model": "",
+    "tags": [],
+    "hero": ""
   },
   {
-    "co": "openai",
     "id": "openai8",
-    "cat": 1,
-    "tip": "给它现有组件和设计规范，生成一个响应式页面。用同一需求比较旧版在移动端的布局和可访问性。",
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "co": "openai",
     "date": "2026-12-11",
-    "hero": "GPT-6.3 Astra 正式发布",
-    "tags": [
-      "编程",
-      "视觉设计",
-      "推理"
-    ],
-    "model": "GPT-6.3 Astra",
+    "cat": 1,
     "title": "OpenAI 发布 GPT-6.3 Astra，提升编程与视觉设计能力",
+    "summary": "新版更擅长从需求搭建完整网站，标准和快速两种 API 模式的服务速度均提升 25%。",
     "points": [
       "在 OpenAI 的网站生成偏好测试中，新版在接近五分之四的对比中胜过 GPT-6.2 Astra。这项结果衡量的是评审偏好。",
       "官方报告的 Terminal-Bench 4.1 得分为 67.3%，代码迁移测试 Vals Code Migration v1.1 为 89.6%。",
       "相较于 6.2 Astra，Plus、Pro 和 Business 的可用额度提升至 3 倍。"
     ],
-    "summary": "新版更擅长从需求搭建完整网站，标准和快速两种 API 模式的服务速度均提升 25%。"
+    "tip": "给它现有组件和设计规范，生成一个响应式页面。用同一需求比较旧版在移动端的布局和可访问性。",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "model": "GPT-6.3 Astra",
+    "tags": [
+      "编程",
+      "视觉设计",
+      "推理"
+    ],
+    "hero": "GPT-6.3 Astra 正式发布"
   },
   {
-    "co": "google",
     "id": "deepmind1",
-    "cat": 1,
-    "tip": "做实时字幕时使用 Live 版。上传会议录音、生成带专业术语的逐字稿，可以先试批量版。",
-    "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+    "co": "google",
     "date": "2026-12-10",
-    "hero": "",
-    "tags": [
-      "语音",
-      "实时转写"
-    ],
-    "model": "Gemini Transcribe 1",
+    "cat": 1,
     "title": "Google 发布 Gemini Transcribe 1 系列语音模型",
+    "summary": "实时和批量转写分成两款模型，适应嘈杂通话，还能自定义最多 1,000 个术语。",
     "points": [
       "Live 1 适合语音助手等实时流式场景，Transcribe 1 面向录音和长音频批量处理。",
       "两者都改进了多语种转写和背景噪音下的准确性。开发者可以通过 Google AI Studio 和 Gemini API 使用。"
     ],
-    "summary": "实时和批量转写分成两款模型，适应嘈杂通话，还能自定义最多 1,000 个术语。"
+    "tip": "做实时字幕时使用 Live 版。上传会议录音、生成带专业术语的逐字稿，可以先试批量版。",
+    "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+    "model": "Gemini Transcribe 1",
+    "tags": [
+      "语音",
+      "实时转写"
+    ],
+    "hero": ""
   },
   {
-    "co": "google",
     "id": "google2",
-    "cat": 2,
-    "tip": "在上传组件里分开显示已验证、未找到信息、验证失败三种状态。",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    "co": "google",
     "date": "2026-12-10",
-    "hero": "",
-    "tags": [],
-    "model": "",
+    "cat": 2,
     "title": "Google 开放 Verify AI API，扩展内容来源验证",
+    "summary": "SynthID Detector 增加 C2PA 内容凭证检查能力，开发者也可以接入验证接口。",
     "points": [
       "检测工具把数字水印和内容凭证信息放在一起，方便核对文件来源。",
       "没有找到水印或凭证，并不能证明内容由人类创作。"
     ],
-    "summary": "SynthID Detector 增加 C2PA 内容凭证检查能力，开发者也可以接入验证接口。"
+    "tip": "在上传组件里分开显示已验证、未找到信息、验证失败三种状态。",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    "model": "",
+    "tags": [],
+    "hero": ""
   },
   {
-    "co": "claude",
     "id": "risk",
-    "cat": 3,
-    "tip": "为智能体界面保留操作记录和中止入口，重要操作执行前展示影响范围。",
-    "url": "https://www.anthropic.com/news/risk-report-updates",
+    "co": "claude",
     "date": "2026-12-10",
-    "hero": "",
-    "tags": [],
-    "model": "",
+    "cat": 3,
     "title": "Anthropic 更新模型对齐与自动化研发风险评估",
+    "summary": "新评估补充了 8 月风险报告，分别讨论模型目标偏离与自动化 AI 研发。",
     "points": [
       "这次发布覆盖两项风险判断，原文提供研究团队的评估依据。"
     ],
-    "summary": "新评估补充了 8 月风险报告，分别讨论模型目标偏离与自动化 AI 研发。"
+    "tip": "为智能体界面保留操作记录和中止入口，重要操作执行前展示影响范围。",
+    "url": "https://www.anthropic.com/news/risk-report-updates",
+    "model": "",
+    "tags": [],
+    "hero": ""
   },
   {
-    "co": "google",
     "id": "google6",
-    "cat": 2,
-    "tip": "先检查你日常使用的编辑器或命令行工具是否已支持对应的订阅登录方式。",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "co": "google",
     "date": "2026-12-09",
-    "hero": "",
-    "tags": [],
-    "model": "",
+    "cat": 2,
     "title": "Google AI Ultra 订阅可用于更多编程工具",
+    "summary": "开发者可以在 OpenCode、Amp 等兼容工具中使用订阅内的 Gemini 4。",
     "points": [
       "首批工具还包括 Vercel 的 fx、Hermes Agent、omp、OpenClaw 和 Pi。"
     ],
-    "summary": "开发者可以在 OpenCode、Amp 等兼容工具中使用订阅内的 Gemini 4。"
+    "tip": "先检查你日常使用的编辑器或命令行工具是否已支持对应的订阅登录方式。",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "model": "",
+    "tags": [],
+    "hero": ""
   },
   {
-    "co": "google",
     "id": "deepmind3",
-    "cat": 1,
-    "tip": "让模型生成透明背景的空状态插画，再分别叠到深色和浅色页面上检查边缘。",
-    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "co": "google",
     "date": "2026-12-08",
-    "hero": "Nano Banana 3 支持分层编辑",
-    "tags": [
-      "图像生成",
-      "局部编辑"
-    ],
-    "model": "Nano Banana 3",
+    "cat": 1,
     "title": "Nano Banana 3 支持分层编辑与透明背景",
+    "summary": "可单独修改图片中的某个对象，多轮编辑时更容易保留原场景和角色特征。",
     "points": [
       "支持分离对象和可编辑图层，修改局部时减少对其他区域的干扰。",
       "原生透明背景使图标和插图更容易叠到不同底色上。"
     ],
-    "summary": "可单独修改图片中的某个对象，多轮编辑时更容易保留原场景和角色特征。"
+    "tip": "让模型生成透明背景的空状态插画，再分别叠到深色和浅色页面上检查边缘。",
+    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "model": "Nano Banana 3",
+    "tags": [
+      "图像生成",
+      "局部编辑"
+    ],
+    "hero": "Nano Banana 3 支持分层编辑"
   },
   {
-    "co": "qwen",
     "id": "q4",
-    "cat": 1,
-    "tip": "适合先拿一个跨多个文件的重构任务做对照测试，看看模型能否遵循项目里原有的约定。",
-    "url": "https://models.dev/",
+    "co": "qwen",
     "date": "2026-12-04",
-    "hero": "",
-    "tags": [
-      "长上下文",
-      "低成本"
-    ],
-    "model": "Qwen4 35B-A3B",
+    "cat": 1,
     "title": "通义千问 Qwen4 35B-A3B 上线，支持百万上下文",
+    "summary": "据 Models.dev 收录的阿里云规格，同规模版本的上下文从约 26 万扩展至 100 万 token。",
     "points": [
       "对照 Qwen3.6 35B-A3B，登记的上下文从 262,144 增至 1,000,000 token。",
       "目录所列每百万输入 token 单价从 0.375 美元降至 0.06 美元。目录可能滞后，计费以实际服务商为准。"
     ],
-    "summary": "据 Models.dev 收录的阿里云规格，同规模版本的上下文从约 26 万扩展至 100 万 token。"
+    "tip": "适合先拿一个跨多个文件的重构任务做对照测试，看看模型能否遵循项目里原有的约定。",
+    "url": "https://models.dev/",
+    "model": "Qwen4 35B-A3B",
+    "tags": [
+      "长上下文",
+      "低成本"
+    ],
+    "hero": ""
   },
   {
-    "co": "google",
     "id": "google11",
-    "cat": 2,
-    "tip": "在同一会话中把「只读分析」切换为「生成修改建议」，并同步刷新界面上的工具权限说明。",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "co": "google",
     "date": "2026-12-03",
-    "hero": "",
-    "tags": [],
-    "model": "",
+    "cat": 2,
     "title": "Gemini API 允许在对话中途修改系统指令",
+    "summary": "无需重开会话就能替换工具和系统指令，并保留提示词缓存。",
     "points": [
       "应用可以在对话进行中调整指令或工具集，并继续利用已有缓存。"
     ],
-    "summary": "无需重开会话就能替换工具和系统指令，并保留提示词缓存。"
+    "tip": "在同一会话中把「只读分析」切换为「生成修改建议」，并同步刷新界面上的工具权限说明。",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "model": "",
+    "tags": [],
+    "hero": ""
   },
   {
-    "co": "minimax",
     "id": "m4",
-    "cat": 1,
-    "tip": "对比 M3 和 M4 时记录完成同一任务需要的交互轮数、耗时和总费用。",
-    "url": "https://platform.minimax.io/docs/release-notes/models",
+    "co": "minimax",
     "date": "2026-12-03",
-    "hero": "",
-    "tags": [
-      "开放权重",
-      "长上下文"
-    ],
-    "model": "MiniMax M4",
+    "cat": 1,
     "title": "MiniMax 发布开放权重旗舰模型 M4",
+    "summary": "M4 聚焦有限算力下的能力提升，延续百万 token 上下文。",
     "points": [
       "官方将 M4 定位为开放权重旗舰模型，重点是计算资源受限时的表现。",
       "Models.dev 收录的标准版上下文为 100 万 token，与 M3 相同。该参数本身不能说明代码质量提升。"
     ],
-    "summary": "M4 聚焦有限算力下的能力提升，延续百万 token 上下文。"
-  },
-  {
-    "co": "zhipu",
-    "id": "glm",
-    "cat": 1,
-    "tip": "用同一个大型组件拆分任务对照两个版本，跑完现有测试，再比较修改范围。",
-    "url": "https://z.ai/blog/glm-5.4",
-    "date": "2026-11-23",
-    "hero": "",
+    "tip": "对比 M3 和 M4 时记录完成同一任务需要的交互轮数、耗时和总费用。",
+    "url": "https://platform.minimax.io/docs/release-notes/models",
+    "model": "MiniMax M4",
     "tags": [
-      "编程",
+      "开放权重",
       "长上下文"
     ],
-    "model": "GLM-5.4",
+    "hero": ""
+  },
+  {
+    "id": "glm",
+    "co": "zhipu",
+    "date": "2026-11-23",
+    "cat": 1,
     "title": "智谱 GLM-5.4 探索更通用的编程能力",
+    "summary": "智谱首次在该系列中引入循环 Transformer 架构，重点改进编程任务。",
     "points": [
       "发布文章围绕通用编程能力和循环架构展开。",
       "Models.dev 列出的上下文仍为 100 万 token，和 GLM-5.3 相同。"
     ],
-    "summary": "智谱首次在该系列中引入循环 Transformer 架构，重点改进编程任务。"
-  },
-  {
-    "co": "google",
-    "id": "deepmind8",
-    "cat": 1,
-    "tip": "先让模型搭建页面，再追加键盘操作和小屏适配需求，看它能否保留原有功能。",
-    "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-    "date": "2026-11-18",
-    "hero": "",
+    "tip": "用同一个大型组件拆分任务对照两个版本，跑完现有测试，再比较修改范围。",
+    "url": "https://z.ai/blog/glm-5.4",
+    "model": "GLM-5.4",
     "tags": [
       "编程",
-      "智能体"
+      "长上下文"
     ],
-    "model": "Gemini 4 Neon",
+    "hero": ""
+  },
+  {
+    "id": "deepmind8",
+    "co": "google",
+    "date": "2026-11-18",
+    "cat": 1,
     "title": "Gemini 4 Neon 加快复杂软件工程任务",
+    "summary": "改进多步指令遵循，用户中途提出修改时，模型更容易跟上新要求。",
     "points": [
       "Google 重点优化了复杂任务从开始到完成的总耗时。",
       "在 Google 内部 Antigravity 测试中，Neon 的编造率低于此前该团队测试的版本。"
     ],
-    "summary": "改进多步指令遵循，用户中途提出修改时，模型更容易跟上新要求。"
+    "tip": "先让模型搭建页面，再追加键盘操作和小屏适配需求，看它能否保留原有功能。",
+    "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+    "model": "Gemini 4 Neon",
+    "tags": [
+      "编程",
+      "智能体"
+    ],
+    "hero": ""
   },
   {
-    "co": "deepseek",
     "id": "dsapi",
-    "cat": 2,
-    "tip": "做带引用的问答页面时，保留原始来源链接，并给上传解析失败设计单独的提示。",
-    "url": "https://api-docs.deepseek.com/zh-cn/updates/#时间-2026-11-13",
+    "co": "deepseek",
     "date": "2026-11-13",
-    "hero": "",
-    "tags": [],
-    "model": "",
+    "cat": 2,
     "title": "DeepSeek 将联网搜索、文件输入和链接阅读开放给开发者",
+    "summary": "服务端处理工具调用和上下文拼接，开发者可以在原有接口里开启这些能力。",
     "points": [
       "适配 Messages、Responses 和 Chat Completions 接口。",
       "PDF、Office 文档和图片可以作为文件输入，搜索结果可以带引用。"
     ],
-    "summary": "服务端处理工具调用和上下文拼接，开发者可以在原有接口里开启这些能力。"
+    "tip": "做带引用的问答页面时，保留原始来源链接，并给上传解析失败设计单独的提示。",
+    "url": "https://api-docs.deepseek.com/zh-cn/updates/#时间-2026-11-13",
+    "model": "",
+    "tags": [],
+    "hero": ""
   },
   {
-    "co": "google",
     "id": "deepmind11",
-    "cat": 1,
-    "tip": "可以先用它完成命名、写测试和解释报错等短任务。",
-    "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+    "co": "google",
     "date": "2026-11-12",
-    "hero": "",
-    "tags": [
-      "低延迟",
-      "编程"
-    ],
-    "model": "Gemini 4 Hydrogen",
+    "cat": 1,
     "title": "Gemini 4 Hydrogen 主打低延迟编程",
+    "summary": "面向高频交互与日常编码，支持 100 万 token 的上下文。",
     "points": [
       "Google 公布的 Artificial Analysis 智能指数中，默认 high 档为 51 分，Argon 为 50 分。",
       "与侧重深度推理的 Carbon 相比，Hydrogen 更强调快速执行。"
     ],
-    "summary": "面向高频交互与日常编码，支持 100 万 token 的上下文。"
+    "tip": "可以先用它完成命名、写测试和解释报错等短任务。",
+    "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+    "model": "Gemini 4 Hydrogen",
+    "tags": [
+      "低延迟",
+      "编程"
+    ],
+    "hero": ""
   },
   {
-    "co": "google",
     "id": "deepmind13",
-    "cat": 1,
-    "tip": "试一条跨前端状态、网络请求和后端数据的 bug，让模型先列出可验证的假设。",
-    "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+    "co": "google",
     "date": "2026-11-10",
-    "hero": "",
-    "tags": [
-      "推理",
-      "复杂调试"
-    ],
-    "model": "Gemini 4 Carbon",
+    "cat": 1,
     "title": "Gemini 4 Carbon 面向复杂调试开放使用",
+    "summary": "相比 Argon，Carbon 愿意使用更多 token 探索方案和反复验证，适合难度较高的任务。",
     "points": [
       "主要用途包括多步骤软件调试与开放式科学研究。",
       "模型会花更多计算量验证候选方案，简单任务要考虑成本和等待时间。"
     ],
-    "summary": "相比 Argon，Carbon 愿意使用更多 token 探索方案和反复验证，适合难度较高的任务。"
+    "tip": "试一条跨前端状态、网络请求和后端数据的 bug，让模型先列出可验证的假设。",
+    "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+    "model": "Gemini 4 Carbon",
+    "tags": [
+      "推理",
+      "复杂调试"
+    ],
+    "hero": ""
   },
   {
-    "co": "claude",
     "id": "fable",
+    "co": "claude",
+    "date": "2026-11-09",
     "cat": 1,
+    "title": "Anthropic 发布 Claude Fable 5.2 和 Mythos 5.2",
+    "summary": "编程、推理和视觉理解同步改善，官方展示了大型软件迁移案例。",
+    "points": [
+      "两个版本共用底层模型，使用权限和安全限制不同。",
+      "Anthropic 的工程团队在发布前用它完成复杂的软件迁移，研究团队也报告了数学和物理任务进展。"
+    ],
     "tip": "框架迁移时，可以让它先识别废弃 API，列出迁移顺序，再按模块输出可回滚的改动。",
     "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-    "date": "2026-11-09",
-    "hero": "",
+    "model": "Claude Fable 5.2 / Mythos 5.2",
     "tags": [
       "编程",
       "视觉",
       "推理"
     ],
-    "model": "Claude Fable 5.2 / Mythos 5.2",
-    "title": "Anthropic 发布 Claude Fable 5.2 和 Mythos 5.2",
-    "points": [
-      "两个版本共用底层模型，使用权限和安全限制不同。",
-      "Anthropic 的工程团队在发布前用它完成复杂的软件迁移，研究团队也报告了数学和物理任务进展。"
-    ],
-    "summary": "编程、推理和视觉理解同步改善，官方展示了大型软件迁移案例。"
+    "hero": ""
   },
   {
-    "co": "kimi",
     "id": "k31",
+    "co": "kimi",
+    "date": "2026-10-24",
     "cat": 1,
+    "title": "Kimi K3.1 Pro 强化编程与 3D 创作",
+    "summary": "基于 K3 增加后训练投入，支持百万 token 上下文，并提供更快的 Highspeed 版本。",
+    "points": [
+      "新版本着重提升了编程、3D 创作、金融研究与智能体任务表现。",
+      "据官方介绍，Highspeed 版速度是标准版的 2 到 3 倍。"
+    ],
     "tip": "用同一份场景说明生成 Three.js 原型，分别检查材质、物体层级和移动端帧率。",
     "url": "https://www.kimi.com/blog/kimi-k3-1-pro",
-    "date": "2026-10-24",
-    "hero": "",
+    "model": "Kimi K3.1 Pro",
     "tags": [
       "编程",
       "3D",
       "创作"
     ],
-    "model": "Kimi K3.1 Pro",
-    "title": "Kimi K3.1 Pro 强化编程与 3D 创作",
-    "points": [
-      "新版本着重提升了编程、3D 创作、金融研究与智能体任务表现。",
-      "据官方介绍，Highspeed 版速度是标准版的 2 到 3 倍。"
-    ],
-    "summary": "基于 K3 增加后训练投入，支持百万 token 上下文，并提供更快的 Highspeed 版本。"
+    "hero": ""
   },
   {
-    "co": "claude",
     "id": "haiku",
-    "cat": 1,
-    "tip": "可以用它提取工单字段，遇到信息缺失时标为待补充。",
-    "url": "https://www.anthropic.com/claude-haiku-5-5",
+    "co": "claude",
     "date": "2026-10-07",
-    "hero": "",
-    "tags": [
-      "低成本",
-      "分类"
-    ],
-    "model": "Claude Haiku 5.5",
+    "cat": 1,
     "title": "Claude Haiku 5.5 降低高频任务成本",
+    "summary": "据 Anthropic 估算，相比 Haiku 4.5，平均运行成本下降约 75%。",
     "points": [
       "面向摘要、分类、数据库查询和实时客服等高频任务。",
       "也可以配合更大的模型承担独立的小型编码子任务。"
     ],
-    "summary": "据 Anthropic 估算，相比 Haiku 4.5，平均运行成本下降约 75%。"
+    "tip": "可以用它提取工单字段，遇到信息缺失时标为待补充。",
+    "url": "https://www.anthropic.com/claude-haiku-5-5",
+    "model": "Claude Haiku 5.5",
+    "tags": [
+      "低成本",
+      "分类"
+    ],
+    "hero": ""
   },
   {
-    "co": "mistral",
     "id": "large4",
-    "cat": 1,
-    "tip": "比较两个版本处理长文档与代码库的效果时，同时记录检索准确率和实际输入量。",
-    "url": "https://models.dev/",
+    "co": "mistral",
     "date": "2026-10-05",
-    "hero": "",
-    "tags": [
-      "模型规格"
-    ],
-    "model": "Mistral Large 4",
+    "cat": 1,
     "title": "Mistral Large 4 的上下文扩展至约 105 万 token",
+    "summary": "据 Models.dev 收录的规格，Large 4 的上下文容量是 Large 3 的 4 倍。",
     "points": [
       "上下文从 262,144 增至 1,048,576 token。目录登记的每百万输入 token 价格从 0.5 美元升至 0.7 美元。",
       "第三方目录仅提供规格参考，实际可用性与价格以服务商为准。"
     ],
-    "summary": "据 Models.dev 收录的规格，Large 4 的上下文容量是 Large 3 的 4 倍。"
-  },
-  {
-    "co": "grok",
-    "id": "grok47",
-    "cat": 1,
-    "tip": "用项目已有的单测与页面截图做版本对照，确认生成质量是否提升。",
+    "tip": "比较两个版本处理长文档与代码库的效果时，同时记录检索准确率和实际输入量。",
     "url": "https://models.dev/",
-    "date": "2026-09-21",
-    "hero": "",
+    "model": "Mistral Large 4",
     "tags": [
       "模型规格"
     ],
-    "model": "Grok 4.7",
+    "hero": ""
+  },
+  {
+    "id": "grok47",
+    "co": "grok",
+    "date": "2026-09-21",
+    "cat": 1,
     "title": "xAI 推出 Grok 4.7，延续 50 万 token 上下文",
+    "summary": "Grok 4.7 与 4.6 的上下文容量和目录单价相同，尚未从该来源确认任务表现的变化。",
     "points": [
       "两个版本每百万输入和输出 token 的目录单价分别为 2 美元和 6 美元。",
       "第三方目录仅提供规格参考，实际可用性与价格以服务商为准。"
     ],
-    "summary": "Grok 4.7 与 4.6 的上下文容量和目录单价相同，尚未从该来源确认任务表现的变化。"
+    "tip": "用项目已有的单测与页面截图做版本对照，确认生成质量是否提升。",
+    "url": "https://models.dev/",
+    "model": "Grok 4.7",
+    "tags": [
+      "模型规格"
+    ],
+    "hero": ""
   }
 ]
