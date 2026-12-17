@@ -1,5 +1,18 @@
 [
   {
+    "id": "3cda2ec0fd020b1e",
+    "co": "claude",
+    "date": "2026-12-17",
+    "cat": 1,
+    "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+    "model": "Claude Fable 5.2",
+    "summary": "Announcements",
+    "points": [],
+    "tags": [],
+    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "source": "Anthropic"
+  },
+  {
     "id": "1d320f90d0c19346",
     "co": "openai",
     "date": "2026-12-16",
@@ -11,19 +24,6 @@
     "tags": [],
     "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
     "source": "OpenAI"
-  },
-  {
-    "id": "3cda2ec0fd020b1e",
-    "co": "claude",
-    "date": "2026-12-16",
-    "cat": 1,
-    "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
-    "model": "Claude Fable 5.2",
-    "summary": "Announcements",
-    "points": [],
-    "tags": [],
-    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-    "source": "Anthropic"
   },
   {
     "id": "832e5970b2824a56",
@@ -75,6 +75,19 @@
     "points": [],
     "tags": [],
     "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "source": "Google DeepMind"
+  },
+  {
+    "id": "f8870cafabb4fdbe",
+    "co": "google",
+    "date": "2026-12-16",
+    "cat": 3,
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "model": "",
+    "summary": "Google DeepMind 发布了新动态，点击查看官方原文。",
+    "points": [],
+    "tags": [],
+    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
     "source": "Google DeepMind"
   },
   {
