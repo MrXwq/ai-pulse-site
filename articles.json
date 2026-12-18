@@ -13,6 +13,26 @@
     "source": "OpenAI"
   },
   {
+    "id": "3b8c855708accf07",
+    "co": "mistral",
+    "date": "2026-12-17",
+    "cat": 1,
+    "title": "Mistral 5 Nano · 模型规格收录",
+    "model": "Mistral 5 Nano",
+    "summary": "上下文为 1,048,576 token，最大输出为 262,144 token。",
+    "points": [
+      "上下文为 1,048,576 token。",
+      "最大输出为 262,144 token。",
+      "每百万输入 token 单价为 0.105 美元。",
+      "每百万输出 token 单价为 0.3 美元。"
+    ],
+    "tags": [
+      "规格收录"
+    ],
+    "url": "https://models.dev/",
+    "source": "Models.dev"
+  },
+  {
     "id": "3cda2ec0fd020b1e",
     "co": "claude",
     "date": "2026-12-17",
@@ -37,6 +57,26 @@
     "tags": [],
     "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
     "source": "Google AI"
+  },
+  {
+    "id": "8fc037c544595575",
+    "co": "mistral",
+    "date": "2026-12-17",
+    "cat": 1,
+    "title": "Mistral 5 Flash · 模型规格收录",
+    "model": "Mistral 5 Flash",
+    "summary": "上下文为 1,048,576 token，最大输出为 262,144 token。",
+    "points": [
+      "上下文为 1,048,576 token。",
+      "最大输出为 262,144 token。",
+      "每百万输入 token 单价为 0.21 美元。",
+      "每百万输出 token 单价为 0.6 美元。"
+    ],
+    "tags": [
+      "规格收录"
+    ],
+    "url": "https://models.dev/",
+    "source": "Models.dev"
   },
   {
     "id": "ad5413747fc50cdc",
