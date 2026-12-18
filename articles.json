@@ -26,6 +26,19 @@
     "source": "OpenAI"
   },
   {
+    "id": "2e3fd1f75ab663a3",
+    "co": "openai",
+    "date": "2026-12-18",
+    "cat": 2,
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "model": "",
+    "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    "points": [],
+    "tags": [],
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "source": "OpenAI"
+  },
+  {
     "id": "554759888dd4b48f",
     "co": "google",
     "date": "2026-12-18",
@@ -46,6 +59,19 @@
     "source": "Models.dev"
   },
   {
+    "id": "c40c46d281c28a26",
+    "co": "openai",
+    "date": "2026-12-18",
+    "cat": 3,
+    "title": "From better models to faster inference with Etched",
+    "model": "",
+    "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+    "points": [],
+    "tags": [],
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "source": "OpenAI"
+  },
+  {
     "id": "cc44bc50fe5a267a",
     "co": "openai",
     "date": "2026-12-18",
@@ -57,6 +83,19 @@
     "tags": [],
     "url": "https://openai.com/index/market-beyond-your-means",
     "source": "OpenAI"
+  },
+  {
+    "id": "d069628529dd0803",
+    "co": "google",
+    "date": "2026-12-18",
+    "cat": 2,
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "model": "",
+    "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+    "points": [],
+    "tags": [],
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "source": "Google AI"
   },
   {
     "id": "03af34166440a205",
