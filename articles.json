@@ -1,5 +1,64 @@
 [
   {
+    "id": "0e960209e0245836",
+    "co": "openai",
+    "date": "2026-12-18",
+    "cat": 2,
+    "title": "How we built Intelligent UI in ChatGPT",
+    "model": "",
+    "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+    "points": [],
+    "tags": [],
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "source": "OpenAI"
+  },
+  {
+    "id": "2773d60c83283b0d",
+    "co": "openai",
+    "date": "2026-12-18",
+    "cat": 3,
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "model": "",
+    "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+    "points": [],
+    "tags": [],
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "source": "OpenAI"
+  },
+  {
+    "id": "554759888dd4b48f",
+    "co": "google",
+    "date": "2026-12-18",
+    "cat": 1,
+    "title": "Gemini Helium · 模型规格收录",
+    "model": "Gemini Helium",
+    "summary": "上下文为 1,048,576 token，最大输出为 65,536 token。",
+    "points": [
+      "上下文为 1,048,576 token。",
+      "最大输出为 65,536 token。",
+      "每百万输入 token 单价为 1.5 美元。",
+      "每百万输出 token 单价为 7.5 美元。"
+    ],
+    "tags": [
+      "规格收录"
+    ],
+    "url": "https://models.dev/",
+    "source": "Models.dev"
+  },
+  {
+    "id": "cc44bc50fe5a267a",
+    "co": "openai",
+    "date": "2026-12-18",
+    "cat": 3,
+    "title": "Market beyond your means",
+    "model": "",
+    "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+    "points": [],
+    "tags": [],
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "source": "OpenAI"
+  },
+  {
     "id": "03af34166440a205",
     "co": "openai",
     "date": "2026-12-17",
@@ -19,10 +78,10 @@
     "cat": 1,
     "title": "Mistral 5 Nano · 模型规格收录",
     "model": "Mistral 5 Nano",
-    "summary": "上下文为 1,048,576 token，最大输出为 262,144 token。",
+    "summary": "上下文为 1,048,576 token，最大输出为 256,000 token。",
     "points": [
       "上下文为 1,048,576 token。",
-      "最大输出为 262,144 token。",
+      "最大输出为 256,000 token。",
       "每百万输入 token 单价为 0.105 美元。",
       "每百万输出 token 单价为 0.3 美元。"
     ],
@@ -65,10 +124,10 @@
     "cat": 1,
     "title": "Mistral 5 Flash · 模型规格收录",
     "model": "Mistral 5 Flash",
-    "summary": "上下文为 1,048,576 token，最大输出为 262,144 token。",
+    "summary": "上下文为 1,048,576 token，最大输出为 256,000 token。",
     "points": [
       "上下文为 1,048,576 token。",
-      "最大输出为 262,144 token。",
+      "最大输出为 256,000 token。",
       "每百万输入 token 单价为 0.21 美元。",
       "每百万输出 token 单价为 0.6 美元。"
     ],
