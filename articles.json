@@ -13,6 +13,19 @@
     "source": "OpenAI"
   },
   {
+    "id": "13723cdec124a22b",
+    "co": "claude",
+    "date": "2026-12-18",
+    "cat": 2,
+    "title": "Expanding our safeguards on AI research",
+    "model": "",
+    "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+    "points": [],
+    "tags": [],
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "source": "Anthropic"
+  },
+  {
     "id": "2773d60c83283b0d",
     "co": "openai",
     "date": "2026-12-18",
@@ -39,6 +52,19 @@
     "source": "OpenAI"
   },
   {
+    "id": "46ba3ce75df3d4eb",
+    "co": "openai",
+    "date": "2026-12-18",
+    "cat": 3,
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "model": "",
+    "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+    "points": [],
+    "tags": [],
+    "url": "https://openai.com/business/customer-stories/qodo",
+    "source": "OpenAI"
+  },
+  {
     "id": "554759888dd4b48f",
     "co": "google",
     "date": "2026-12-18",
@@ -57,6 +83,19 @@
     ],
     "url": "https://models.dev/",
     "source": "Models.dev"
+  },
+  {
+    "id": "c0bab5d1b82e5882",
+    "co": "openai",
+    "date": "2026-12-18",
+    "cat": 2,
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "model": "",
+    "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+    "points": [],
+    "tags": [],
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "source": "OpenAI"
   },
   {
     "id": "c40c46d281c28a26",
