@@ -1,5 +1,18 @@
 [
   {
+    "id": "135b4e4e2b37e1b4",
+    "co": "openai",
+    "date": "2026-12-22",
+    "cat": 2,
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "model": "",
+    "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "points": [],
+    "tags": [],
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "source": "OpenAI"
+  },
+  {
     "id": "438bbdd13ed4d1c6",
     "co": "google",
     "date": "2026-12-22",
@@ -37,6 +50,19 @@
     "tags": [],
     "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
     "source": "Kimi"
+  },
+  {
+    "id": "bc873dd872975b53",
+    "co": "openai",
+    "date": "2026-12-22",
+    "cat": 2,
+    "title": "An update on OpenAI’s approach to safety cases",
+    "model": "",
+    "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+    "points": [],
+    "tags": [],
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "source": "OpenAI"
   },
   {
     "id": "0453002acebff8e0",
