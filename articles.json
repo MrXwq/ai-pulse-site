@@ -1,5 +1,31 @@
 [
   {
+    "id": "438bbdd13ed4d1c6",
+    "co": "google",
+    "date": "2026-12-22",
+    "cat": 3,
+    "title": "Bringing real-time security oversight to AI agents",
+    "model": "",
+    "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "points": [],
+    "tags": [],
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "source": "Google DeepMind"
+  },
+  {
+    "id": "550cfc4fd625e4f0",
+    "co": "openai",
+    "date": "2026-12-22",
+    "cat": 3,
+    "title": "Opening an OpenAI Office in Canada",
+    "model": "",
+    "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+    "points": [],
+    "tags": [],
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "source": "OpenAI"
+  },
+  {
     "id": "9bfa40a34b4cc8fd",
     "co": "kimi",
     "date": "2026-12-22",
