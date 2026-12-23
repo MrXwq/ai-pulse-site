@@ -1,5 +1,18 @@
 [
   {
+    "id": "de116b7b25570a3a",
+    "co": "openai",
+    "date": "2026-12-23",
+    "cat": 3,
+    "title": "Animating worlds",
+    "model": "",
+    "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "points": [],
+    "tags": [],
+    "url": "https://openai.com/index/animating-worlds",
+    "source": "OpenAI"
+  },
+  {
     "id": "135b4e4e2b37e1b4",
     "co": "openai",
     "date": "2026-12-22",
