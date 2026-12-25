@@ -1,5 +1,18 @@
 [
   {
+    "id": "8f04a57056f5fdb7",
+    "co": "deepseek",
+    "date": "2026-12-25",
+    "cat": 2,
+    "title": "Search API 支持图片搜索",
+    "model": "",
+    "summary": "Search API 现已支持图片搜索，由 DeepSeek 自研搜索引擎提供支持：支持以文搜图与以图搜图，可附带文字描述辅助搜索，也可只对图片中的指定区域进行搜索。结果包含图片与文字，计费标准与文本搜索一致。使用方式见 网页搜索指南 。",
+    "points": [],
+    "tags": [],
+    "url": "https://api-docs.deepseek.com/zh-cn/updates/#%E6%97%B6%E9%97%B4-2026-12-25",
+    "source": "DeepSeek"
+  },
+  {
     "id": "b5b0a39949333097",
     "co": "openai",
     "date": "2026-12-23",
